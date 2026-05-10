@@ -1,0 +1,36 @@
+{
+  "annotations": {
+    "changelogDate": "20260510121033"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "seqNo",
+      "fieldType": "Integer"
+    },
+    {
+      "fieldName": "name",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "fiveElement",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "solarName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "hiddenStems",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "boneWeight",
+      "fieldType": "Integer"
+    }
+  ],
+  "name": "Branches12",
+  "pagination": "infinite-scroll",
+  "relationships": [],
+  "searchEngine": "no"
+}

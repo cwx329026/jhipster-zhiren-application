@@ -1,0 +1,28 @@
+{
+  "annotations": {
+    "changelogDate": "20260510121034"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "seqNo",
+      "fieldType": "Integer"
+    },
+    {
+      "fieldName": "solarName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "solarTime",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "lunarTime",
+      "fieldType": "String"
+    }
+  ],
+  "name": "SolarTime",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no"
+}
