@@ -1,0 +1,38 @@
+
+entity Stems10 {
+  seqNo Integer
+  name String
+  emolument String
+  lodging String
+  fiveElement String
+}
+
+entity Branches12 {
+	seqNo Integer 
+    name String 
+    fiveElement String
+    solarName String
+    hiddenStems String
+    boneWeight Integer 
+}
+
+entity SolarTime{
+    seqNo Integer 
+    solarName String 
+    solarTime String
+    lunarTime String
+}
+
+// Set pagination options
+paginate Stems10 with infinite-scroll
+paginate Branches12 with infinite-scroll
+paginate SolarTime with pagination
+
+// Use Data Transfer Objects (DTO)
+// dto * with mapstruct
+
+// Set service options to all except few
+//service all with serviceImpl except Employee, Job
+
+// Set an angular suffix
+// angularSuffix * with mySuffix

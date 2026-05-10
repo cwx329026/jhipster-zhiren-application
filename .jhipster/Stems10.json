@@ -1,0 +1,32 @@
+{
+  "annotations": {
+    "changelogDate": "20260510121032"
+  },
+  "applications": ["*"],
+  "fields": [
+    {
+      "fieldName": "seqNo",
+      "fieldType": "Integer"
+    },
+    {
+      "fieldName": "name",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "emolument",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "lodging",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "fiveElement",
+      "fieldType": "String"
+    }
+  ],
+  "name": "Stems10",
+  "pagination": "infinite-scroll",
+  "relationships": [],
+  "searchEngine": "no"
+}

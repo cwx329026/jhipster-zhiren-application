@@ -44,6 +44,9 @@ public class CacheConfiguration {
             createCache(cm, com.zhiren.daliuren.domain.User.class.getName());
             createCache(cm, com.zhiren.daliuren.domain.Authority.class.getName());
             createCache(cm, com.zhiren.daliuren.domain.User.class.getName() + ".authorities");
+            createCache(cm, com.zhiren.daliuren.domain.Stems10.class.getName());
+            createCache(cm, com.zhiren.daliuren.domain.Branches12.class.getName());
+            createCache(cm, com.zhiren.daliuren.domain.SolarTime.class.getName());
             // jhipster-needle-ehcache-add-entry
         };
     }
